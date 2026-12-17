@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#5da7ad">
+    <meta name="description" content="Ferien am See, das Café To'n Windbüdel und das Gestüt Schierensee in der Holsteinischen Schweiz.">
+    <title>ErlebnisReich Gestüt Schierensee</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="wordmark" href="#start" aria-label="Gestüt Schierensee – Startseite">
+        <span class="wordmark-small">ErlebnisReich</span>
+        <span class="wordmark-large">Gestüt Schierensee</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-navigation">
+        <span></span><span></span><span class="visually-hidden">Menü öffnen</span>
+      </button>
+      <nav class="main-navigation" id="main-navigation" aria-label="Hauptnavigation">
+        <a href="index.html">Startseite</a>
+        <details class="nav-dropdown">
+          <summary>Ferienwohnungen</summary>
+          <div class="dropdown-links">
+            <a href="ferienwohnungen.html">Alle Wohnungen</a>
+            <a href="eulenturm.html">Eulenturm</a>
+            <a href="fischerkate.html">Fischerkate</a>
+            <a href="entennest.html">Entennest</a>
+          </div>
+        </details>
+        <a href="muehle.html">Mühle</a>
+        <a href="see.html">See</a>
+        <a href="gestuet.html">Gestüt</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="start" aria-label="Gestüt Schierensee am See">
+        <div class="hero-frame">
+          <img
+            class="hero-image"
+            src="assets/slide-1.jpg"
+            alt="Blick über den Schierensee zur reetgedeckten Kate; zwei Kanus liegen am Ufer"
+            fetchpriority="high"
+          >
+          <div class="water-tint" aria-hidden="true"></div>
+          <div class="hero-shade" aria-hidden="true"></div>
+          <div class="hero-caption">
+            <span class="eyebrow">Holsteinische Schweiz · Grebin</span>
+            <span class="hero-caption-title">Ein besonderer Ort am See</span>
+          </div>
+          <button class="slide-control slide-previous" type="button" aria-label="Vorheriges Bild">‹</button>
+          <button class="slide-control slide-next" type="button" aria-label="Nächstes Bild">›</button>
+          <div class="slide-counter" aria-live="polite"><span class="slide-current">1</span> <span aria-hidden="true">/</span> 4</div>
+        </div>
+        <div class="hero-bottomline">
+          <span>Ferienwohnungen · Café · Gestüt</span>
+        <a class="text-link" href="ferienwohnungen.html">Jetzt buchen <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="welcome section-wrap" aria-labelledby="welcome-title">
+        <div class="welcome-copy">
+          <img class="brand-mark" src="assets/brand-mark.png" alt="" aria-hidden="true">
+          <p class="eyebrow eyebrow-dark">Moin aus Grebin</p>
+          <h1 id="welcome-title">Herzlich<br><em>Willkommen</em></h1>
+          <p class="welcome-intro">Mein Name ist Julius. Ich bin hier der Haus- und Hofhund, Begrüßer und Charmeur bei den vierbeinigen Dorfschönen – und selbstverständlich der Gästekumpel.</p>
+          <p>Da meine Menschen eine Menge an der Backe haben, übernehme ich ab und an ein paar Sonderaufgaben. Heute möchte ich Euch unsere Homepage vorstellen: Schaut Euch um und erlebt einen ersten Eindruck davon, was Euch in unserem ErlebnisReich erwartet.</p>
+          <a class="button button-dark" href="#entdecken">Unser ErlebnisReich entdecken <span aria-hidden="true">↗</span></a>
+        </div>
+        <figure class="julius-photo">
+          <img src="assets/julius.png" alt="Julius, Haus- und Hofhund auf Gestüt Schierensee" loading="lazy">
+          <figcaption>Julius · Gästekumpel</figcaption>
+        </figure>
+      </section>
+
+      <section class="discover" id="entdecken" aria-label="Das ErlebnisReich">
+        <div class="section-heading section-wrap">
+          <p class="eyebrow eyebrow-dark">Ein Ort, viele Lieblingsplätze</p>
+          <h2>Schierens<span>ee</span></h2>
+          <p>Zwischen Wasser, Weide und Windmühle liegt unser kleines Stück Holsteinische Schweiz.</p>
+        </div>
+
+        <div class="feature-grid section-wrap">
+          <article class="feature-card" id="muehle">
+            <img src="https://www.holsteinischeschweiz.de/fileadmin/Mediendatenbank/TZHS/siehs-mal-anders/Erlebnisreich_Gestuet_Schierensee/erlebnisreich-gestuet-schierensee-siehs-mal-anders-1.jpg" alt="Die historische Grebiner Mühle in der Landschaft" loading="lazy">
+            <div class="feature-card-copy">
+              <p class="eyebrow eyebrow-dark">Alte Mühle Grebin</p>
+              <h3>To’n Windbüdel</h3>
+              <p>Bis 1947 wurde in unserer Mühle „Wagria“ Korn gemahlen. Heute ist sie Café und Veranstaltungsort. Auf der Karte stehen Kuchen, Torten und Windbüdel – süß oder herzhaft.</p>
+              <a class="text-link" href="muehle.html">Mehr erfahren <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+          <article class="feature-card feature-card-reverse" id="gestuet">
+            <img src="https://dam.destination.one/635871/a34636eaf583f1aff3ba4c54170b73445a012aefe2d7bcb6da10de3d4010bb91/gest-t-schierensee.jpg" alt="Reetgedeckte Gebäude und Weiden des Gestüts Schierensee" loading="lazy">
+            <div class="feature-card-copy">
+              <p class="eyebrow eyebrow-dark">Die Heimat der Achal-Tekkiner</p>
+              <h3>Das Gestüt</h3>
+              <p>Im Naturpark Holsteinische Schweiz, umgeben von einer besonderen Hügel- und Seenlandschaft: Das Gestüt umfasst mehr als 14 Hektar Weideland und den eigenen Schierensee.</p>
+              <a class="text-link" href="gestuet.html">Mehr erfahren <span aria-hidden="true">↗</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="lake-section" id="see">
+        <div class="lake-image" role="img" aria-label="Die reetgedeckte Fischerkate direkt am Schierensee"></div>
+        <div class="lake-copy">
+          <p class="eyebrow">Zeit am Wasser</p>
+          <h2>Der See<br>gehört zum Urlaub.</h2>
+          <p>Schwimmen, angeln, mit dem Boot hinausfahren oder einfach die Seele baumeln lassen. Für unsere Gäste stehen zwei Bootsstege und Angelboote bereit.</p>
+          <a class="button button-light" href="see.html">Den Schierensee entdecken <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="reviews section-wrap" aria-labelledby="reviews-title">
+        <p class="eyebrow eyebrow-dark">Erinnerungen, die bleiben</p>
+        <h2 id="reviews-title">Was unsere Gäste sagen</h2>
+        <div class="review-grid">
+          <blockquote>
+            <span class="review-stars" aria-label="5 von 5 Sternen">★★★★★</span>
+            <p>„Herrlich, hoffentlich kommen wir bald mal wieder … Rundum gelungener Urlaub.“</p>
+            <cite>Anja S.</cite>
+          </blockquote>
+          <blockquote>
+            <span class="review-stars" aria-label="5 von 5 Sternen">★★★★★</span>
+            <p>„Wundervolles Ambiente. Reizende Gastgeber. Ein guter Ort zum Abschalten.“</p>
+            <cite>Martin K.</cite>
+          </blockquote>
+          <blockquote>
+            <span class="review-stars" aria-label="5 von 5 Sternen">★★★★★</span>
+            <p>„So liebevoll eingerichtet. Die Inhaber sind superfreundlich. Es ist idyllisch und nichts fehlt.“</p>
+            <cite>Ena W.</cite>
+          </blockquote>
+        </div>
+      </section>
+
+      <section class="instagram-band">
+        <div>
+          <p class="eyebrow">Ein Stück Schierensee für unterwegs</p>
+          <h2>Folgen Sie uns auf Instagram</h2>
+          <p>Markieren Sie Ihre Bilder mit <strong>#schierensee</strong>.</p>
+        </div>
+        <a class="button button-light" href="https://www.instagram.com/explore/tags/schierensee/" target="_blank" rel="noreferrer">#schierensee <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer" id="kontakt">
+      <div class="footer-main section-wrap">
+        <div class="footer-brand">
+          <span class="wordmark-small">ErlebnisReich</span>
+          <span class="wordmark-large">Gestüt Schierensee</span>
+          <p>Ein besonderer Ort in der Holsteinischen Schweiz.</p>
+        </div>
+        <div class="footer-column">
+          <h2>Öffnungszeiten Mühle</h2>
+          <p>Montag bis Sonntag<br>11–18 Uhr</p>
+        </div>
+        <div class="footer-column">
+          <h2>Unser Kontakt</h2>
+          <address>Grebiner Redder 30–32<br>24329 Grebin</address>
+          <a href="tel:+494383518161">04383 518161</a><br>
+          <a href="tel:+49171740651">0171 7400651</a><br>
+          <a href="mailto:info@gestuet-schierensee.de">info@gestuet-schierensee.de</a>
+        </div>
+        <form class="newsletter" id="newsletter-form">
+          <label for="newsletter-email">Post aus Schierensee</label>
+          <p>Neuigkeiten und schöne Anlässe aus unserem ErlebnisReich.</p>
+          <div class="newsletter-fields">
+            <input id="newsletter-name" name="name" type="text" placeholder="Ihr Name" autocomplete="name" required>
+            <input id="newsletter-email" name="email" type="email" placeholder="Ihre E-Mail-Adresse" autocomplete="email" required>
+            <button type="submit" aria-label="Für den Newsletter anmelden">Anmelden <span aria-hidden="true">→</span></button>
+          </div>
+          <p class="form-note" id="form-note" aria-live="polite">Das Newsletter-Formular ist im lokalen Entwurf noch nicht mit dem Versand verbunden.</p>
+        </form>
+      </div>
+      <div class="footer-legal section-wrap">
+        <span>© 2026 ErlebnisReich Gestüt Schierensee</span>
+        <div>
+          <a href="https://gestuet-schierensee.de/impressum.html">Impressum</a>
+          <a href="https://gestuet-schierensee.de/datenschutz.html">Datenschutz</a>
+          <a href="https://gestuet-schierensee.de/agb.html">AGB</a>
+        </div>
+      </div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
