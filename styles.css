@@ -976,6 +976,11 @@ h3 {
   background: var(--paper);
 }
 
+.detail-facts .detail-fact-wide {
+  grid-column: 1 / -1;
+  min-height: auto;
+}
+
 .detail-facts strong,
 .detail-facts span {
   display: block;
