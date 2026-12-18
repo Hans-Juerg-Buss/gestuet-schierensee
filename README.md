@@ -8,7 +8,7 @@ Im Projektordner `node serve.mjs` starten und anschließend [http://127.0.0.1:41
 
 ## Veröffentlichung
 
-GitHub Pages veröffentlicht die statische Website aus dem Repository. Änderungen an `main` starten automatisch einen neuen Deployment-Lauf. Die Website ist unter [https://hans-juerg-buss.github.io/gestuet-schierensee/](https://hans-juerg-buss.github.io/gestuet-schierensee/) erreichbar.
+GitHub Pages veröffentlicht die statische Website aus dem Hauptverzeichnis von `main`. Änderungen an `main` werden automatisch veröffentlicht. Die Website ist unter [https://hans-juerg-buss.github.io/gestuet-schierensee/](https://hans-juerg-buss.github.io/gestuet-schierensee/) erreichbar.
 
 ## Seiten
 
