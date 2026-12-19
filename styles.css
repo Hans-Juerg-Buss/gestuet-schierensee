@@ -1019,6 +1019,10 @@ h3 {
   list-style: none;
 }
 
+.amenity-list-full {
+  grid-template-columns: minmax(0, 1fr);
+}
+
 .amenity-list li {
   color: #46595d;
   font-size: 13px;
@@ -1052,6 +1056,15 @@ h3 {
   margin: 15px 0 0;
   color: var(--muted);
   font-size: 11px;
+}
+
+.detail-note-lines {
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.detail-note-lines span {
+  display: block;
 }
 
 .booking-section {
