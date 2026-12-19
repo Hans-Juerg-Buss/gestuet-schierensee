@@ -1023,6 +1023,10 @@ h3 {
   grid-template-columns: minmax(0, 1fr);
 }
 
+.amenity-list-lead {
+  grid-column: 1 / -1;
+}
+
 .amenity-list li {
   color: #46595d;
   font-size: 13px;
