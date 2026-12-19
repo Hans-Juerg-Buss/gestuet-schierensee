@@ -1023,7 +1023,7 @@ h3 {
   grid-template-columns: minmax(0, 1fr);
 }
 
-.amenity-list-lead {
+.amenity-list-wide {
   grid-column: 1 / -1;
 }
 
